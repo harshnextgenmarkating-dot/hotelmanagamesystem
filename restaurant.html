@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omega Hotel | Restaurant & Bar</title>
+  <meta name="description" content="Omega is a modern hotel destination offering intuitive bookings for rooms, dining and events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="restaurant">
+  <header>
+    <div class="navbar">
+      <a class="logo" href="index.html">Omega</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <ul>
+          <li><a data-page="home" href="index.html">Home</a></li>
+          <li><a data-page="rooms" href="rooms.html">Rooms</a></li>
+          <li><a data-page="restaurant" href="restaurant.html">Restaurant</a></li>
+          <li><a data-page="meetings" href="meetings.html">Meetings</a></li>
+          <li><a data-page="offers" href="offers.html">Offers</a></li>
+          <li><a data-page="about" href="about.html">About</a></li>
+          <li><a data-page="contact" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: linear-gradient(120deg, rgba(236, 72, 153, 0.8), rgba(14, 165, 233, 0.7)), url('https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1600&q=80');">
+      <h1>The Greenhouse: a culinary love letter to the coast</h1>
+      <p>Reserve a table beneath the living canopy. Expect seasonal tasting menus, mindful plant-based journeys and mixology inspired by botanicals.</p>
+    </section>
+
+    <section class="section">
+      <h2>Reserve your table</h2>
+      <div class="grid cols-2">
+        <form id="restaurant-form" class="form" aria-label="Restaurant reservation form">
+          <div class="form-grid">
+            <label>Date
+              <input type="date" name="date" required />
+            </label>
+            <label>Time
+              <select name="time" required>
+                <option value="17:30">5:30 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="18:30">6:30 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="19:30">7:30 PM</option>
+                <option value="20:00">8:00 PM</option>
+              </select>
+            </label>
+            <label>Party size
+              <input type="number" name="party-size" min="1" max="12" value="2" required />
+            </label>
+            <label>Occasion
+              <select name="occasion">
+                <option value="casual">Casual dining</option>
+                <option value="celebration">Celebration</option>
+                <option value="business">Business</option>
+              </select>
+            </label>
+          </div>
+          <label>Preferences
+            <textarea name="notes" placeholder="Share dietary notes or seating preferences"></textarea>
+          </label>
+          <div class="actions">
+            <button class="btn" type="submit">Request reservation</button>
+          </div>
+        </form>
+        <div>
+          <div id="availability-notice" class="alert">Select a time and party size to view availability.</div>
+          <h3>Seasonal menus</h3>
+          <p>Each menu highlights coastal farmers, regenerative seafood and botanical cocktails cultivated on our rooftop garden.</p>
+          <div class="grid cols-1" data-menu-list></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <h2>Dining experiences</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>Chef's table</h3>
+            <p>A front-row seat to culinary innovation with a personalised tasting menu and sommelier pairings.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Weekend greenhouse brunch</h3>
+            <p>Interactive stations, live jazz and wellness elixirs curated by our mixologists.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Private dining salon</h3>
+            <p>Host intimate celebrations with bespoke menus, floral styling and AV support.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>Omega</h4>
+        <p>Omega is a lifestyle hotel in the heart of the city, designed for curious travellers, food lovers and event visionaries.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>210 Harbor Avenue, Aurora District<br />+1 (212) 555-0147<br />concierge@stayomega.com</p>
+      </div>
+      <div>
+        <h4>Stay in touch</h4>
+        <p>Subscribe for curated offers and city inspiration.</p>
+        <form class="form" style="padding: 0; box-shadow: none; background: transparent;">
+          <label>Email address
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+          <div class="actions">
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Omega Hotel Collection. Crafted for seamless stays.</div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

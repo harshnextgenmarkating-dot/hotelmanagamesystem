@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omega Hotel | Rooms & Suites</title>
+  <meta name="description" content="Omega is a modern hotel destination offering intuitive bookings for rooms, dining and events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="rooms">
+  <header>
+    <div class="navbar">
+      <a class="logo" href="index.html">Omega</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <ul>
+          <li><a data-page="home" href="index.html">Home</a></li>
+          <li><a data-page="rooms" href="rooms.html">Rooms</a></li>
+          <li><a data-page="restaurant" href="restaurant.html">Restaurant</a></li>
+          <li><a data-page="meetings" href="meetings.html">Meetings</a></li>
+          <li><a data-page="offers" href="offers.html">Offers</a></li>
+          <li><a data-page="about" href="about.html">About</a></li>
+          <li><a data-page="contact" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: linear-gradient(120deg, rgba(13, 110, 253, 0.85), rgba(244, 114, 182, 0.6)), url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1600&q=80');">
+      <h1>Rooms & suites curated for every journey</h1>
+      <p>Choose from serene urban sanctuaries to multi-level lofts. Every stay includes smart-room controls, curated minibar and wellness rituals on demand.</p>
+    </section>
+
+    <section class="section">
+      <h2>Find your ideal space</h2>
+      <div class="filters">
+        <label>Room type
+          <select id="room-type">
+            <option value="all">All</option>
+            <option value="standard">Standard</option>
+            <option value="deluxe">Deluxe</option>
+            <option value="suite">Suites</option>
+          </select>
+        </label>
+        <label>Guests
+          <select id="guest-count">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </label>
+        <label>Budget (per night)
+          <input type="range" id="price-range" min="150" max="450" step="10" value="400" oninput="this.nextElementSibling.textContent='$' + this.value" />
+          <span>$400</span>
+        </label>
+      </div>
+      <p id="room-results"></p>
+      <div class="grid cols-3" data-room-list></div>
+    </section>
+
+    <section class="section alt">
+      <h2>Thoughtful in-room details</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>Wellness lighting</h3>
+            <p>AI-calibrated circadian lighting adapts to your timezone, easing jet lag and setting the mood for productivity or rest.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Connected concierge</h3>
+            <p>Control climate, entertainment and service requests with voice or the Omega app, available in 8 languages.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Sustainable comfort</h3>
+            <p>Rooms feature organic linens, zero single-use plastics and locally crafted amenities.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>Omega</h4>
+        <p>Omega is a lifestyle hotel in the heart of the city, designed for curious travellers, food lovers and event visionaries.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>210 Harbor Avenue, Aurora District<br />+1 (212) 555-0147<br />concierge@stayomega.com</p>
+      </div>
+      <div>
+        <h4>Stay in touch</h4>
+        <p>Subscribe for curated offers and city inspiration.</p>
+        <form class="form" style="padding: 0; box-shadow: none; background: transparent;">
+          <label>Email address
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+          <div class="actions">
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Omega Hotel Collection. Crafted for seamless stays.</div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

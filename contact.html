@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omega Hotel | Contact</title>
+  <meta name="description" content="Omega is a modern hotel destination offering intuitive bookings for rooms, dining and events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="contact">
+  <header>
+    <div class="navbar">
+      <a class="logo" href="index.html">Omega</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <ul>
+          <li><a data-page="home" href="index.html">Home</a></li>
+          <li><a data-page="rooms" href="rooms.html">Rooms</a></li>
+          <li><a data-page="restaurant" href="restaurant.html">Restaurant</a></li>
+          <li><a data-page="meetings" href="meetings.html">Meetings</a></li>
+          <li><a data-page="offers" href="offers.html">Offers</a></li>
+          <li><a data-page="about" href="about.html">About</a></li>
+          <li><a data-page="contact" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: linear-gradient(120deg, rgba(14, 165, 233, 0.8), rgba(234, 179, 8, 0.7)), url('https://images.unsplash.com/photo-1526779259212-939e64758c80?auto=format&fit=crop&w=1600&q=80');">
+      <h1>We're here around the clock</h1>
+      <p>Whether you're planning a celebration, coordinating travel logistics or need real-time support, our concierge team is ready.</p>
+    </section>
+
+    <section class="section">
+      <div class="grid cols-2">
+        <form id="contact-form" class="form" aria-label="Contact Omega">
+          <div class="form-grid">
+            <label>Full name
+              <input type="text" name="name" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" required />
+            </label>
+            <label>Phone
+              <input type="tel" name="phone" placeholder="+1 212 555 0147" />
+            </label>
+            <label>Topic
+              <select name="topic">
+                <option value="stay">Upcoming stay</option>
+                <option value="event">Meetings & events</option>
+                <option value="dining">Dining</option>
+                <option value="media">Media & partnerships</option>
+              </select>
+            </label>
+          </div>
+          <label>How can we help?
+            <textarea name="message" required></textarea>
+          </label>
+          <div class="actions">
+            <button class="btn" type="submit">Send message</button>
+          </div>
+          <p id="contact-status" aria-live="polite"></p>
+        </form>
+        <div>
+          <div class="contact-info">
+            <div class="contact-card">
+              <h3>Visit</h3>
+              <p>210 Harbor Avenue<br />Aurora District, Metropolis</p>
+            </div>
+            <div class="contact-card">
+              <h3>Call</h3>
+              <p>Front desk: +1 (212) 555-0147<br />Events: +1 (212) 555-0124</p>
+            </div>
+            <div class="contact-card">
+              <h3>Email</h3>
+              <p>concierge@stayomega.com<br />events@stayomega.com</p>
+            </div>
+          </div>
+          <div class="map">
+            <iframe title="Omega location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.843347399835!2d-73.98513002361561!3d40.75889677138979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzMyLjAiTiA3M8KwNTknMDIuMiJX!5e0!3m2!1sen!2sus!4v1689280000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>Omega</h4>
+        <p>Omega is a lifestyle hotel in the heart of the city, designed for curious travellers, food lovers and event visionaries.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>210 Harbor Avenue, Aurora District<br />+1 (212) 555-0147<br />concierge@stayomega.com</p>
+      </div>
+      <div>
+        <h4>Stay in touch</h4>
+        <p>Subscribe for curated offers and city inspiration.</p>
+        <form class="form" style="padding: 0; box-shadow: none; background: transparent;">
+          <label>Email address
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+          <div class="actions">
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Omega Hotel Collection. Crafted for seamless stays.</div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
